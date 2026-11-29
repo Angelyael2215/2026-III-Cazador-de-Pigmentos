@@ -14,13 +14,6 @@ juego interactivo de combinacion de colores
 - Python 3.12 o posterior.
 - Git.
 - Docker Engine con el complemento `docker compose` para usar MySQL en un contenedor. También se puede usar SQLite sin instalar un servidor de base de datos.
-- En Debian/Ubuntu, las herramientas necesarias para compilar `mysqlclient`:
-
-```bash
-sudo apt update
-sudo apt install -y build-essential pkg-config default-libmysqlclient-dev
-```
-
 ### Obtener el proyecto e instalar dependencias
 
 ```bash
